@@ -1,0 +1,1184 @@
+{
+  "development": {
+    "table_ready": {
+      "baseline": {
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        },
+        "heapBytes": {
+          "median": 38922060,
+          "min": 38920336,
+          "max": 38970000,
+          "n": 5
+        },
+        "domNodes": {
+          "median": 95324,
+          "min": 95324,
+          "max": 95324,
+          "n": 5
+        }
+      },
+      "memo": {
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        },
+        "heapBytes": {
+          "median": 39237656,
+          "min": 39200472,
+          "max": 39244852,
+          "n": 5
+        },
+        "domNodes": {
+          "median": 95324,
+          "min": 95324,
+          "max": 95324,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        },
+        "heapBytes": {
+          "median": 8776908,
+          "min": 8772600,
+          "max": 8816496,
+          "n": 5
+        },
+        "domNodes": {
+          "median": 687,
+          "min": 687,
+          "max": 687,
+          "n": 5
+        }
+      }
+    },
+    "unrelated_update": {
+      "baseline": {
+        "eventToPaintMs": {
+          "median": 640.6000000000931,
+          "min": 617.6000000000931,
+          "max": 659.8000000002794,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 392.49999999720603,
+          "min": 379.5000000037253,
+          "max": 418.49999999953434,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        }
+      },
+      "memo": {
+        "eventToPaintMs": {
+          "median": 160.29999999981374,
+          "min": 155.59999999962747,
+          "max": 177,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 115.50000000093132,
+          "min": 112.10000000009313,
+          "max": 132.80000000074506,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "eventToPaintMs": {
+          "median": 14.699999999720603,
+          "min": 14.299999999813735,
+          "max": 17.199999999720603,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 6.90000000083819,
+          "min": 6.7999999998137355,
+          "max": 9.499999999534339,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        }
+      }
+    },
+    "search": {
+      "baseline": {
+        "eventToPaintMs": {
+          "median": 187.5,
+          "min": 180.60000000009313,
+          "max": 197.09999999962747,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 36.6999999997206,
+          "min": 34.40000000083819,
+          "max": 45.49999999953434,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "n": 5
+        }
+      },
+      "memo": {
+        "eventToPaintMs": {
+          "median": 117.6999999997206,
+          "min": 116.60000000009313,
+          "max": 131.10000000009313,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 7.500000000465661,
+          "min": 6.800000000279397,
+          "max": 8,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "eventToPaintMs": {
+          "median": 19.799999999813735,
+          "min": 19,
+          "max": 22,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 13.700000000186265,
+          "min": 13.699999999720603,
+          "max": 15.100000000093132,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        }
+      }
+    },
+    "category_filter": {
+      "baseline": {
+        "eventToPaintMs": {
+          "median": 448.40000000037253,
+          "min": 427.89999999990687,
+          "max": 458.20000000018626,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 258.40000000037253,
+          "min": 254.89999999804422,
+          "max": 275.49999999813735,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 1250,
+          "min": 1250,
+          "max": 1250,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 1250,
+          "min": 1250,
+          "max": 1250,
+          "n": 5
+        }
+      },
+      "memo": {
+        "eventToPaintMs": {
+          "median": 162,
+          "min": 156.8000000002794,
+          "max": 170.3000000002794,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 32.8000000002794,
+          "min": 32.10000000009313,
+          "max": 38.5,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 1250,
+          "min": 1250,
+          "max": 1250,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "eventToPaintMs": {
+          "median": 22.299999999813735,
+          "min": 20.299999999813735,
+          "max": 26,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 9.899999999906868,
+          "min": 9.800000000279397,
+          "max": 11.499999999534339,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        }
+      }
+    },
+    "sort": {
+      "baseline": {
+        "eventToPaintMs": {
+          "median": 1917.8999999999069,
+          "min": 1682.7999999998137,
+          "max": 1970.3999999999069,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 429.50000000046566,
+          "min": 410.29999999841675,
+          "max": 514.9000000045635,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        }
+      },
+      "memo": {
+        "eventToPaintMs": {
+          "median": 1109,
+          "min": 1103.7999999998137,
+          "max": 1143,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 129.59999999962747,
+          "min": 123.50000000046566,
+          "max": 130.2999999988824,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "eventToPaintMs": {
+          "median": 29.200000000186265,
+          "min": 26.299999999813735,
+          "max": 32.10000000009313,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 16,
+          "min": 15.400000000372529,
+          "max": 20.600000000093132,
+          "n": 5
+        },
+        "commits": {
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        }
+      }
+    },
+    "scroll": {
+      "baseline": {
+        "scrollMs": {
+          "median": 1486.6999999997206,
+          "min": 1449,
+          "max": 1605.3999999999069,
+          "n": 5
+        },
+        "longTasks": {
+          "median": 0,
+          "min": 0,
+          "max": 1,
+          "n": 5
+        },
+        "longTaskMs": {
+          "median": 0,
+          "min": 0,
+          "max": 76,
+          "n": 5
+        }
+      },
+      "memo": {
+        "scrollMs": {
+          "median": 1543.6000000000931,
+          "min": 1528.2000000001863,
+          "max": 1571,
+          "n": 5
+        },
+        "longTasks": {
+          "median": 1,
+          "min": 0,
+          "max": 1,
+          "n": 5
+        },
+        "longTaskMs": {
+          "median": 50,
+          "min": 0,
+          "max": 52,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "scrollMs": {
+          "median": 706.2000000001863,
+          "min": 653,
+          "max": 779.6999999997206,
+          "n": 5
+        },
+        "longTasks": {
+          "median": 0,
+          "min": 0,
+          "max": 1,
+          "n": 5
+        },
+        "longTaskMs": {
+          "median": 0,
+          "min": 0,
+          "max": 51,
+          "n": 5
+        }
+      }
+    },
+    "first_details": {
+      "baseline": {
+        "actionMs": {
+          "median": 805.4897999999957,
+          "min": 798.3055000000168,
+          "max": 860.9326000000001,
+          "n": 5
+        }
+      },
+      "memo": {
+        "actionMs": {
+          "median": 666.347299999994,
+          "min": 652.0498999999982,
+          "max": 701.6201000000001,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "actionMs": {
+          "median": 159.89830000000075,
+          "min": 153.0069000000076,
+          "max": 167.30910000001313,
+          "n": 5
+        }
+      }
+    }
+  },
+  "production": {
+    "table_ready": {
+      "baseline": {
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        },
+        "heapBytes": {
+          "median": 18843948,
+          "min": 18842476,
+          "max": 18888840,
+          "n": 5
+        },
+        "domNodes": {
+          "median": 95320,
+          "min": 95320,
+          "max": 95320,
+          "n": 5
+        }
+      },
+      "memo": {
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        },
+        "heapBytes": {
+          "median": 18962868,
+          "min": 18952508,
+          "max": 18966912,
+          "n": 5
+        },
+        "domNodes": {
+          "median": 95320,
+          "min": 95320,
+          "max": 95320,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        },
+        "heapBytes": {
+          "median": 4867860,
+          "min": 4827052,
+          "max": 4871664,
+          "n": 5
+        },
+        "domNodes": {
+          "median": 683,
+          "min": 683,
+          "max": 683,
+          "n": 5
+        }
+      }
+    },
+    "unrelated_update": {
+      "baseline": {
+        "eventToPaintMs": {
+          "median": 117.70000000018626,
+          "min": 107.89999999990687,
+          "max": 128.79999999981374,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        }
+      },
+      "memo": {
+        "eventToPaintMs": {
+          "median": 45.700000000186265,
+          "min": 41.700000000186265,
+          "max": 48,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "eventToPaintMs": {
+          "median": 6.100000000093132,
+          "min": 5,
+          "max": 7.399999999906868,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        }
+      }
+    },
+    "search": {
+      "baseline": {
+        "eventToPaintMs": {
+          "median": 98.1999999997206,
+          "min": 93.5,
+          "max": 103.3000000002794,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "n": 5
+        }
+      },
+      "memo": {
+        "eventToPaintMs": {
+          "median": 96.3000000002794,
+          "min": 96.10000000009313,
+          "max": 109.89999999990687,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 100,
+          "min": 100,
+          "max": 100,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "eventToPaintMs": {
+          "median": 9.700000000186265,
+          "min": 7.600000000093132,
+          "max": 11.600000000093132,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        }
+      }
+    },
+    "category_filter": {
+      "baseline": {
+        "eventToPaintMs": {
+          "median": 134,
+          "min": 129.39999999990687,
+          "max": 141.20000000018626,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 1250,
+          "min": 1250,
+          "max": 1250,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 1250,
+          "min": 1250,
+          "max": 1250,
+          "n": 5
+        }
+      },
+      "memo": {
+        "eventToPaintMs": {
+          "median": 114.39999999990687,
+          "min": 111.29999999981374,
+          "max": 138.20000000018626,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 1250,
+          "min": 1250,
+          "max": 1250,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "eventToPaintMs": {
+          "median": 12,
+          "min": 11.800000000279397,
+          "max": 12.100000000093132,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        }
+      }
+    },
+    "sort": {
+      "baseline": {
+        "eventToPaintMs": {
+          "median": 1056.1000000000931,
+          "min": 980.3000000002794,
+          "max": 1087.4000000003725,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        }
+      },
+      "memo": {
+        "eventToPaintMs": {
+          "median": 977.6999999997206,
+          "min": 962.8999999999069,
+          "max": 1054.9000000003725,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 5000,
+          "min": 5000,
+          "max": 5000,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "eventToPaintMs": {
+          "median": 14.600000000093132,
+          "min": 14.099999999627471,
+          "max": 19.699999999720603,
+          "n": 5
+        },
+        "renderMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "commits": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "rowRenders": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        },
+        "renderedRows": {
+          "median": 19,
+          "min": 19,
+          "max": 19,
+          "n": 5
+        }
+      }
+    },
+    "scroll": {
+      "baseline": {
+        "scrollMs": {
+          "median": 1527.2999999998137,
+          "min": 1500.2000000001863,
+          "max": 1670.3999999999069,
+          "n": 5
+        },
+        "longTasks": {
+          "median": 1,
+          "min": 0,
+          "max": 3,
+          "n": 5
+        },
+        "longTaskMs": {
+          "median": 52,
+          "min": 0,
+          "max": 158,
+          "n": 5
+        }
+      },
+      "memo": {
+        "scrollMs": {
+          "median": 1594.7999999998137,
+          "min": 1514.7000000001863,
+          "max": 1888.5,
+          "n": 5
+        },
+        "longTasks": {
+          "median": 1,
+          "min": 0,
+          "max": 10,
+          "n": 5
+        },
+        "longTaskMs": {
+          "median": 50,
+          "min": 0,
+          "max": 623,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "scrollMs": {
+          "median": 343.10000000009313,
+          "min": 334.29999999981374,
+          "max": 391.70000000018626,
+          "n": 5
+        },
+        "longTasks": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        },
+        "longTaskMs": {
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "n": 5
+        }
+      }
+    },
+    "first_details": {
+      "baseline": {
+        "actionMs": {
+          "median": 284.51720000000205,
+          "min": 270.7357000000193,
+          "max": 312.8469000000041,
+          "n": 5
+        }
+      },
+      "memo": {
+        "actionMs": {
+          "median": 576.4207999999999,
+          "min": 548.5346999999965,
+          "max": 598.1415999999881,
+          "n": 5
+        }
+      },
+      "optimized": {
+        "actionMs": {
+          "median": 236.2341999999917,
+          "min": 159.91640000001644,
+          "max": 256.98429999999644,
+          "n": 5
+        }
+      }
+    }
+  },
+  "lighthouse": {
+    "baseline": {
+      "score": {
+        "median": 67,
+        "min": 65,
+        "max": 75,
+        "n": 5
+      },
+      "fcpMs": {
+        "median": 209.51350000000002,
+        "min": 208.74970000000002,
+        "max": 210.20280000000002,
+        "n": 5
+      },
+      "lcpMs": {
+        "median": 1904.27025,
+        "min": 387.5344,
+        "max": 1910.3042,
+        "n": 5
+      },
+      "tbtMs": {
+        "median": 648.0000000000001,
+        "min": 641,
+        "max": 729,
+        "n": 5
+      },
+      "speedIndexMs": {
+        "median": 552.6770042475499,
+        "min": 549.2255955166552,
+        "max": 595.1903294663707,
+        "n": 5
+      },
+      "cls": {
+        "median": 0.01429896737457679,
+        "min": 0.01429896737457679,
+        "max": 0.01429896737457679,
+        "n": 5
+      }
+    },
+    "optimized": {
+      "score": {
+        "median": 92,
+        "min": 92,
+        "max": 92,
+        "n": 5
+      },
+      "fcpMs": {
+        "median": 210.39999999999998,
+        "min": 209.2643,
+        "max": 211.0994,
+        "n": 5
+      },
+      "lcpMs": {
+        "median": 1906.6,
+        "min": 1904.9883,
+        "max": 1907.6491,
+        "n": 5
+      },
+      "tbtMs": {
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "n": 5
+      },
+      "speedIndexMs": {
+        "median": 447.53888047788513,
+        "min": 427.5034156721258,
+        "max": 463.1184230357317,
+        "n": 5
+      },
+      "cls": {
+        "median": 0,
+        "min": 0,
+        "max": 0,
+        "n": 5
+      }
+    }
+  },
+  "bundles": {
+    "baseline": {
+      "initialBytes": 257356,
+      "initialGzip": 79138,
+      "totalBytes": 257356,
+      "totalGzip": 79138,
+      "chunks": 1
+    },
+    "optimized": {
+      "initialBytes": 240985,
+      "initialGzip": 75203,
+      "totalBytes": 308280,
+      "totalGzip": 97063,
+      "chunks": 8
+    }
+  }
+}

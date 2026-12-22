@@ -1,0 +1,945 @@
+{
+  "mode": "production",
+  "repeats": 5,
+  "viewport": "1440x1050",
+  "browser": "159.0.4402.72",
+  "cpu": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+  "platform": "win32",
+  "node": "v24.19.0",
+  "throttling": "none for interactions",
+  "dataSha256": "b85b6aa16d912943b31c2e1c8b17a7e3dd22a88ac804440aba15564e7ab950d5",
+  "apiDelayMs": 50,
+  "measurement": "event to second requestAnimationFrame; React durations available only in development",
+  "results": [
+    {
+      "variant": "baseline",
+      "run": 0,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18843912,
+      "domNodes": 95320
+    },
+    {
+      "variant": "baseline",
+      "run": 0,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 128.60000000009313,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 0,
+      "scenario": "search",
+      "eventToPaintMs": 103.3000000002794,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 100,
+      "renderedRows": 100
+    },
+    {
+      "variant": "baseline",
+      "run": 0,
+      "scenario": "category_filter",
+      "eventToPaintMs": 140.40000000037253,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 1250,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "baseline",
+      "run": 0,
+      "scenario": "sort",
+      "eventToPaintMs": 1087.4000000003725,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 0,
+      "scenario": "scroll",
+      "scrollMs": 1670.3999999999069,
+      "longTasks": 3,
+      "longTaskMs": 158
+    },
+    {
+      "variant": "baseline",
+      "run": 0,
+      "scenario": "first_details",
+      "actionMs": 291.4243999999999
+    },
+    {
+      "variant": "memo",
+      "run": 0,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18952508,
+      "domNodes": 95320
+    },
+    {
+      "variant": "memo",
+      "run": 0,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 45.700000000186265,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 0,
+      "scenario": "search",
+      "eventToPaintMs": 96.10000000009313,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 100
+    },
+    {
+      "variant": "memo",
+      "run": 0,
+      "scenario": "category_filter",
+      "eventToPaintMs": 117,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "memo",
+      "run": 0,
+      "scenario": "sort",
+      "eventToPaintMs": 962.8999999999069,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 0,
+      "scenario": "scroll",
+      "scrollMs": 1533.2000000001863,
+      "longTasks": 0,
+      "longTaskMs": 0
+    },
+    {
+      "variant": "memo",
+      "run": 0,
+      "scenario": "first_details",
+      "actionMs": 548.5346999999965
+    },
+    {
+      "variant": "optimized",
+      "run": 0,
+      "scenario": "table_ready",
+      "renderedRows": 19,
+      "heapBytes": 4867896,
+      "domNodes": 683
+    },
+    {
+      "variant": "optimized",
+      "run": 0,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 7.399999999906868,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 0,
+      "scenario": "search",
+      "eventToPaintMs": 11.600000000093132,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 0,
+      "scenario": "category_filter",
+      "eventToPaintMs": 12.100000000093132,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 0,
+      "scenario": "sort",
+      "eventToPaintMs": 19.699999999720603,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 0,
+      "scenario": "scroll",
+      "scrollMs": 349.70000000018626,
+      "longTasks": 0,
+      "longTaskMs": 0
+    },
+    {
+      "variant": "optimized",
+      "run": 0,
+      "scenario": "first_details",
+      "actionMs": 243.75069999999687
+    },
+    {
+      "variant": "optimized",
+      "run": 1,
+      "scenario": "table_ready",
+      "renderedRows": 19,
+      "heapBytes": 4871664,
+      "domNodes": 683
+    },
+    {
+      "variant": "optimized",
+      "run": 1,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 6.2999999998137355,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 1,
+      "scenario": "search",
+      "eventToPaintMs": 7.600000000093132,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 1,
+      "scenario": "category_filter",
+      "eventToPaintMs": 12,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 1,
+      "scenario": "sort",
+      "eventToPaintMs": 15.899999999906868,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 1,
+      "scenario": "scroll",
+      "scrollMs": 391.70000000018626,
+      "longTasks": 0,
+      "longTaskMs": 0
+    },
+    {
+      "variant": "optimized",
+      "run": 1,
+      "scenario": "first_details",
+      "actionMs": 165.98769999999786
+    },
+    {
+      "variant": "memo",
+      "run": 1,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18962868,
+      "domNodes": 95320
+    },
+    {
+      "variant": "memo",
+      "run": 1,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 48,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 1,
+      "scenario": "search",
+      "eventToPaintMs": 96.29999999981374,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 100
+    },
+    {
+      "variant": "memo",
+      "run": 1,
+      "scenario": "category_filter",
+      "eventToPaintMs": 138.20000000018626,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "memo",
+      "run": 1,
+      "scenario": "sort",
+      "eventToPaintMs": 1015.2999999998137,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 1,
+      "scenario": "scroll",
+      "scrollMs": 1613.8000000002794,
+      "longTasks": 1,
+      "longTaskMs": 58
+    },
+    {
+      "variant": "memo",
+      "run": 1,
+      "scenario": "first_details",
+      "actionMs": 576.4207999999999
+    },
+    {
+      "variant": "baseline",
+      "run": 1,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18842476,
+      "domNodes": 95320
+    },
+    {
+      "variant": "baseline",
+      "run": 1,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 112.29999999981374,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 1,
+      "scenario": "search",
+      "eventToPaintMs": 99.60000000009313,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 100,
+      "renderedRows": 100
+    },
+    {
+      "variant": "baseline",
+      "run": 1,
+      "scenario": "category_filter",
+      "eventToPaintMs": 129.39999999990687,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 1250,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "baseline",
+      "run": 1,
+      "scenario": "sort",
+      "eventToPaintMs": 980.3000000002794,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 1,
+      "scenario": "scroll",
+      "scrollMs": 1527.2999999998137,
+      "longTasks": 1,
+      "longTaskMs": 50
+    },
+    {
+      "variant": "baseline",
+      "run": 1,
+      "scenario": "first_details",
+      "actionMs": 312.8469000000041
+    },
+    {
+      "variant": "baseline",
+      "run": 2,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18888724,
+      "domNodes": 95320
+    },
+    {
+      "variant": "baseline",
+      "run": 2,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 117.70000000018626,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 2,
+      "scenario": "search",
+      "eventToPaintMs": 98.1999999997206,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 100,
+      "renderedRows": 100
+    },
+    {
+      "variant": "baseline",
+      "run": 2,
+      "scenario": "category_filter",
+      "eventToPaintMs": 133.79999999981374,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 1250,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "baseline",
+      "run": 2,
+      "scenario": "sort",
+      "eventToPaintMs": 1056.1000000000931,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 2,
+      "scenario": "scroll",
+      "scrollMs": 1500.2000000001863,
+      "longTasks": 1,
+      "longTaskMs": 52
+    },
+    {
+      "variant": "baseline",
+      "run": 2,
+      "scenario": "first_details",
+      "actionMs": 284.51720000000205
+    },
+    {
+      "variant": "memo",
+      "run": 2,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18966912,
+      "domNodes": 95320
+    },
+    {
+      "variant": "memo",
+      "run": 2,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 43,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 2,
+      "scenario": "search",
+      "eventToPaintMs": 109.89999999990687,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 100
+    },
+    {
+      "variant": "memo",
+      "run": 2,
+      "scenario": "category_filter",
+      "eventToPaintMs": 114.39999999990687,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "memo",
+      "run": 2,
+      "scenario": "sort",
+      "eventToPaintMs": 977.6999999997206,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 2,
+      "scenario": "scroll",
+      "scrollMs": 1514.7000000001863,
+      "longTasks": 0,
+      "longTaskMs": 0
+    },
+    {
+      "variant": "memo",
+      "run": 2,
+      "scenario": "first_details",
+      "actionMs": 583.2811999999976
+    },
+    {
+      "variant": "optimized",
+      "run": 2,
+      "scenario": "table_ready",
+      "renderedRows": 19,
+      "heapBytes": 4867860,
+      "domNodes": 683
+    },
+    {
+      "variant": "optimized",
+      "run": 2,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 5.800000000279397,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 2,
+      "scenario": "search",
+      "eventToPaintMs": 8,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 2,
+      "scenario": "category_filter",
+      "eventToPaintMs": 11.800000000279397,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 2,
+      "scenario": "sort",
+      "eventToPaintMs": 14.600000000093132,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 2,
+      "scenario": "scroll",
+      "scrollMs": 341.20000000018626,
+      "longTasks": 0,
+      "longTaskMs": 0
+    },
+    {
+      "variant": "optimized",
+      "run": 2,
+      "scenario": "first_details",
+      "actionMs": 256.98429999999644
+    },
+    {
+      "variant": "optimized",
+      "run": 3,
+      "scenario": "table_ready",
+      "renderedRows": 19,
+      "heapBytes": 4827064,
+      "domNodes": 683
+    },
+    {
+      "variant": "optimized",
+      "run": 3,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 6.100000000093132,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 3,
+      "scenario": "search",
+      "eventToPaintMs": 11.299999999813735,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 3,
+      "scenario": "category_filter",
+      "eventToPaintMs": 12.100000000093132,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 3,
+      "scenario": "sort",
+      "eventToPaintMs": 14.099999999627471,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 3,
+      "scenario": "scroll",
+      "scrollMs": 334.29999999981374,
+      "longTasks": 0,
+      "longTaskMs": 0
+    },
+    {
+      "variant": "optimized",
+      "run": 3,
+      "scenario": "first_details",
+      "actionMs": 236.2341999999917
+    },
+    {
+      "variant": "memo",
+      "run": 3,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18961552,
+      "domNodes": 95320
+    },
+    {
+      "variant": "memo",
+      "run": 3,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 41.700000000186265,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 3,
+      "scenario": "search",
+      "eventToPaintMs": 104.59999999962747,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 100
+    },
+    {
+      "variant": "memo",
+      "run": 3,
+      "scenario": "category_filter",
+      "eventToPaintMs": 112.10000000009313,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "memo",
+      "run": 3,
+      "scenario": "sort",
+      "eventToPaintMs": 1054.9000000003725,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 3,
+      "scenario": "scroll",
+      "scrollMs": 1594.7999999998137,
+      "longTasks": 1,
+      "longTaskMs": 50
+    },
+    {
+      "variant": "memo",
+      "run": 3,
+      "scenario": "first_details",
+      "actionMs": 598.1415999999881
+    },
+    {
+      "variant": "baseline",
+      "run": 3,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18843948,
+      "domNodes": 95320
+    },
+    {
+      "variant": "baseline",
+      "run": 3,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 107.89999999990687,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 3,
+      "scenario": "search",
+      "eventToPaintMs": 96.60000000009313,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 100,
+      "renderedRows": 100
+    },
+    {
+      "variant": "baseline",
+      "run": 3,
+      "scenario": "category_filter",
+      "eventToPaintMs": 141.20000000018626,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 1250,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "baseline",
+      "run": 3,
+      "scenario": "sort",
+      "eventToPaintMs": 1063.3999999999069,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 3,
+      "scenario": "scroll",
+      "scrollMs": 1552.1000000000931,
+      "longTasks": 2,
+      "longTaskMs": 100
+    },
+    {
+      "variant": "baseline",
+      "run": 3,
+      "scenario": "first_details",
+      "actionMs": 277.73099999999977
+    },
+    {
+      "variant": "baseline",
+      "run": 4,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18888840,
+      "domNodes": 95320
+    },
+    {
+      "variant": "baseline",
+      "run": 4,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 128.79999999981374,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 4,
+      "scenario": "search",
+      "eventToPaintMs": 93.5,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 100,
+      "renderedRows": 100
+    },
+    {
+      "variant": "baseline",
+      "run": 4,
+      "scenario": "category_filter",
+      "eventToPaintMs": 134,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 1250,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "baseline",
+      "run": 4,
+      "scenario": "sort",
+      "eventToPaintMs": 1012.7000000001863,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 5000,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "baseline",
+      "run": 4,
+      "scenario": "scroll",
+      "scrollMs": 1516.2000000001863,
+      "longTasks": 0,
+      "longTaskMs": 0
+    },
+    {
+      "variant": "baseline",
+      "run": 4,
+      "scenario": "first_details",
+      "actionMs": 270.7357000000193
+    },
+    {
+      "variant": "memo",
+      "run": 4,
+      "scenario": "table_ready",
+      "renderedRows": 5000,
+      "heapBytes": 18963052,
+      "domNodes": 95320
+    },
+    {
+      "variant": "memo",
+      "run": 4,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 46,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 4,
+      "scenario": "search",
+      "eventToPaintMs": 96.3000000002794,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 100
+    },
+    {
+      "variant": "memo",
+      "run": 4,
+      "scenario": "category_filter",
+      "eventToPaintMs": 111.29999999981374,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 1250
+    },
+    {
+      "variant": "memo",
+      "run": 4,
+      "scenario": "sort",
+      "eventToPaintMs": 973.7999999998137,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 5000
+    },
+    {
+      "variant": "memo",
+      "run": 4,
+      "scenario": "scroll",
+      "scrollMs": 1888.5,
+      "longTasks": 10,
+      "longTaskMs": 623
+    },
+    {
+      "variant": "memo",
+      "run": 4,
+      "scenario": "first_details",
+      "actionMs": 554.9335999999894
+    },
+    {
+      "variant": "optimized",
+      "run": 4,
+      "scenario": "table_ready",
+      "renderedRows": 19,
+      "heapBytes": 4827052,
+      "domNodes": 683
+    },
+    {
+      "variant": "optimized",
+      "run": 4,
+      "scenario": "unrelated_update",
+      "eventToPaintMs": 5,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 0,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 4,
+      "scenario": "search",
+      "eventToPaintMs": 9.700000000186265,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 4,
+      "scenario": "category_filter",
+      "eventToPaintMs": 12,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 4,
+      "scenario": "sort",
+      "eventToPaintMs": 14.299999999813735,
+      "renderMs": 0,
+      "commits": 0,
+      "rowRenders": 19,
+      "renderedRows": 19
+    },
+    {
+      "variant": "optimized",
+      "run": 4,
+      "scenario": "scroll",
+      "scrollMs": 343.10000000009313,
+      "longTasks": 0,
+      "longTaskMs": 0
+    },
+    {
+      "variant": "optimized",
+      "run": 4,
+      "scenario": "first_details",
+      "actionMs": 159.91640000001644
+    }
+  ]
+}

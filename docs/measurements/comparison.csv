@@ -1,0 +1,58 @@
+mode,scenario,metric,baseline_median,memo_median,optimized_median,reduction_percent
+development,table_ready,renderedRows,5000,5000,19,99.62
+development,table_ready,heapBytes,38922060,39237656,8776908,77.45004246948902
+development,table_ready,domNodes,95324,95324,687,99.27930007133565
+development,unrelated_update,eventToPaintMs,640.6000000000931,160.29999999981374,14.699999999720603,97.70527630350945
+development,unrelated_update,renderMs,392.49999999720603,115.50000000093132,6.90000000083819,98.24203821633445
+development,unrelated_update,commits,1,1,1,0
+development,unrelated_update,rowRenders,5000,0,0,100
+development,unrelated_update,renderedRows,5000,5000,19,99.62
+development,search,eventToPaintMs,187.5,117.6999999997206,19.799999999813735,89.44000000009935
+development,search,renderMs,36.6999999997206,7.500000000465661,13.700000000186265,62.670299726728715
+development,search,commits,1,1,1,0
+development,search,rowRenders,100,0,19,81
+development,search,renderedRows,100,100,19,81
+development,category_filter,eventToPaintMs,448.40000000037253,162,22.299999999813735,95.02676181984941
+development,category_filter,renderMs,258.40000000037253,32.8000000002794,9.899999999906868,96.16873065019637
+development,category_filter,commits,1,1,1,0
+development,category_filter,rowRenders,1250,0,19,98.48
+development,category_filter,renderedRows,1250,1250,19,98.48
+development,sort,eventToPaintMs,1917.8999999999069,1109,29.200000000186265,98.47750143385016
+development,sort,renderMs,429.50000000046566,129.59999999962747,16,96.27473806752441
+development,sort,commits,1,1,1,0
+development,sort,rowRenders,5000,0,19,99.62
+development,sort,renderedRows,5000,5000,19,99.62
+development,scroll,scrollMs,1486.6999999997206,1543.6000000000931,706.2000000001863,52.49882289632616
+development,scroll,longTasks,0,1,0,n/a
+development,scroll,longTaskMs,0,50,0,n/a
+development,first_details,actionMs,805.4897999999957,666.347299999994,159.89830000000075,80.14893546758735
+production,table_ready,renderedRows,5000,5000,19,99.62
+production,table_ready,heapBytes,18843948,18962868,4867860,74.16751521496451
+production,table_ready,domNodes,95320,95320,683,99.28346621905162
+production,unrelated_update,eventToPaintMs,117.70000000018626,45.700000000186265,6.100000000093132,94.81733220043884
+production,unrelated_update,rowRenders,5000,0,0,100
+production,unrelated_update,renderedRows,5000,5000,19,99.62
+production,search,eventToPaintMs,98.1999999997206,96.3000000002794,9.700000000186265,90.12219959245023
+production,search,rowRenders,100,0,19,81
+production,search,renderedRows,100,100,19,81
+production,category_filter,eventToPaintMs,134,114.39999999990687,12,91.04477611940298
+production,category_filter,rowRenders,1250,0,19,98.48
+production,category_filter,renderedRows,1250,1250,19,98.48
+production,sort,eventToPaintMs,1056.1000000000931,977.6999999997206,14.600000000093132,98.61755515575307
+production,sort,rowRenders,5000,0,19,99.62
+production,sort,renderedRows,5000,5000,19,99.62
+production,scroll,scrollMs,1527.2999999998137,1594.7999999998137,343.10000000009313,77.53552019903522
+production,scroll,longTasks,1,1,0,100
+production,scroll,longTaskMs,52,50,0,100
+production,first_details,actionMs,284.51720000000205,576.4207999999999,236.2341999999917,16.97015154092969
+lighthouse,authenticated cold load,score,67,,92,25 score points
+lighthouse,authenticated cold load,fcpMs,209.51350000000002,,210.39999999999998,-0.42312309230667966
+lighthouse,authenticated cold load,lcpMs,1904.27025,,1906.6,-0.12234345413944667
+lighthouse,authenticated cold load,tbtMs,648.0000000000001,,0,100
+lighthouse,authenticated cold load,speedIndexMs,552.6770042475499,,447.53888047788513,19.023430133990576
+lighthouse,authenticated cold load,cls,0.01429896737457679,,0,100
+bundle,JavaScript,initialBytes,257356,,240985,6.361227249413264
+bundle,JavaScript,initialGzip,79138,,75203,4.972326821501681
+bundle,JavaScript,totalBytes,257356,,308280,-19.78737624147096
+bundle,JavaScript,totalGzip,79138,,97063,-22.650307058555942
+bundle,JavaScript,chunks,1,,8,-700

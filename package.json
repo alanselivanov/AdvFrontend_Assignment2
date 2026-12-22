@@ -1,0 +1,42 @@
+{
+  "name": "flowlens-performance",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev:baseline": "vite --config baseline/vite.config.ts",
+    "dev:optimized": "vite --config optimized/vite.config.ts",
+    "build": "tsc --noEmit && npm run build:baseline && npm run build:optimized",
+    "build:baseline": "vite build --config baseline/vite.config.ts",
+    "build:optimized": "vite build --config optimized/vite.config.ts",
+    "preview:baseline": "vite preview --config baseline/vite.config.ts",
+    "preview:optimized": "vite preview --config optimized/vite.config.ts",
+    "test": "vitest run",
+    "test:functional": "node tools/functional.mjs",
+    "measure": "node tools/measure.mjs",
+    "measure:production": "node tools/measure.mjs --production",
+    "profile": "node tools/profile.mjs",
+    "profile:browser": "node tools/devtools.mjs",
+    "measure:results": "node tools/results.mjs",
+    "measure:loading": "node tools/lighthouse.mjs"
+  },
+  "dependencies": {
+    "@tanstack/react-virtual": "^3.13.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lighthouse": "^13.0.0",
+    "playwright": "^1.57.0",
+    "react-devtools-inline": "^7.0.0",
+    "react-is": "^19.0.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.4.6",
+    "vitest": "4.1.12"
+  }
+}

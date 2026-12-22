@@ -1,0 +1,122 @@
+[
+  {
+    "dataset": "CSE-CIC-IDS2018",
+    "model": "Isolation Forest",
+    "representation": "Flow",
+    "fpr": 1.0466824256712943,
+    "recall": 4.192225495292554,
+    "precision": 12.506567542767705,
+    "f1": 6.278407051039547,
+    "ap": 16.185253798576785
+  },
+  {
+    "dataset": "CSE-CIC-IDS2018",
+    "model": "Isolation Forest",
+    "representation": "History",
+    "fpr": 1.2566321446403155,
+    "recall": 92.30289377924103,
+    "precision": 72.48783417706785,
+    "f1": 81.20371209088393,
+    "ap": 84.74901110428013
+  },
+  {
+    "dataset": "CSE-CIC-IDS2018",
+    "model": "Isolation Forest",
+    "representation": "Flow + History",
+    "fpr": 1.089070142763323,
+    "recall": 6.46797204412869,
+    "precision": 17.56706165845018,
+    "f1": 9.454245875721437,
+    "ap": 22.69027378113981
+  },
+  {
+    "dataset": "CSE-CIC-IDS2018",
+    "model": "Autoencoder",
+    "representation": "Flow",
+    "fpr": 1.1539983467547292,
+    "recall": 10.113787327441806,
+    "precision": 19.985251509602257,
+    "f1": 13.327189873634909,
+    "ap": 23.16699945410717
+  },
+  {
+    "dataset": "CSE-CIC-IDS2018",
+    "model": "Autoencoder",
+    "representation": "History",
+    "fpr": 1.6425965480735962,
+    "recall": 90.17847859989602,
+    "precision": 67.74288508776506,
+    "f1": 76.96358212006706,
+    "ap": 90.68127597784347
+  },
+  {
+    "dataset": "CSE-CIC-IDS2018",
+    "model": "Autoencoder",
+    "representation": "Flow + History",
+    "fpr": 1.52044699774388,
+    "recall": 90.71102639634958,
+    "precision": 68.32476466429269,
+    "f1": 77.85588751980265,
+    "ap": 82.92513956535011
+  },
+  {
+    "dataset": "CICIDS2017",
+    "model": "Isolation Forest",
+    "representation": "Flow",
+    "fpr": 1.447035226275542,
+    "recall": 69.06964404156533,
+    "precision": 96.43581178406235,
+    "f1": 80.48413161790371,
+    "ap": 94.9615176961483
+  },
+  {
+    "dataset": "CICIDS2017",
+    "model": "Isolation Forest",
+    "representation": "History",
+    "fpr": 1.2466466090008774,
+    "recall": 75.42593411452576,
+    "precision": 97.11268468610095,
+    "f1": 84.48854279288675,
+    "ap": 98.07291951353052
+  },
+  {
+    "dataset": "CICIDS2017",
+    "model": "Isolation Forest",
+    "representation": "Flow + History",
+    "fpr": 1.2070327190673187,
+    "recall": 70.1413884589874,
+    "precision": 97.05450269933786,
+    "f1": 81.43184927329222,
+    "ap": 96.28126999659949
+  },
+  {
+    "dataset": "CICIDS2017",
+    "model": "Autoencoder",
+    "representation": "Flow",
+    "fpr": 1.2673937570515232,
+    "recall": 54.38204731372983,
+    "precision": 95.38941457927001,
+    "f1": 65.91052838514693,
+    "ap": 92.93302485323682
+  },
+  {
+    "dataset": "CICIDS2017",
+    "model": "Autoencoder",
+    "representation": "History",
+    "fpr": 1.7714052902093518,
+    "recall": 87.14116736679195,
+    "precision": 96.4664714363791,
+    "f1": 91.00328288254633,
+    "ap": 96.61591928982034
+  },
+  {
+    "dataset": "CICIDS2017",
+    "model": "Autoencoder",
+    "representation": "Flow + History",
+    "fpr": 1.9022815594835152,
+    "recall": 99.64304665045324,
+    "precision": 96.74318739570774,
+    "f1": 98.1715503739667,
+    "ap": 98.88104498104857
+  }
+]

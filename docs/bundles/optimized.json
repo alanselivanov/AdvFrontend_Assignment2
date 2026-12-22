@@ -1,0 +1,172 @@
+[
+  {
+    "file": "assets/index-uGsPdDVF.js",
+    "entry": true,
+    "bytes": 240985,
+    "gzip": 75203,
+    "imports": [],
+    "dynamicImports": [
+      "assets/Overview-Ck5u3oK1.js",
+      "assets/Alerts-hpwckxSX.js",
+      "assets/Experiments-tFnYJEHN.js",
+      "assets/Settings-B1oVkY0U.js"
+    ],
+    "modules": [
+      "\u0000vite/modulepreload-polyfill.js",
+      "\u0000commonjsHelpers.js",
+      "node_modules/react/jsx-runtime.js?commonjs-module",
+      "node_modules/react/cjs/react-jsx-runtime.production.js?commonjs-exports",
+      "node_modules/react/cjs/react-jsx-runtime.production.js",
+      "node_modules/react/jsx-runtime.js",
+      "node_modules/react/jsx-runtime.js?commonjs-es-import",
+      "node_modules/react/index.js?commonjs-module",
+      "node_modules/react/cjs/react.production.js?commonjs-exports",
+      "node_modules/react/cjs/react.production.js",
+      "node_modules/react/index.js",
+      "node_modules/react/index.js?commonjs-es-import",
+      "node_modules/react-dom/client.js?commonjs-module",
+      "node_modules/react-dom/cjs/react-dom-client.production.js?commonjs-exports",
+      "node_modules/scheduler/index.js?commonjs-module",
+      "node_modules/scheduler/cjs/scheduler.production.js?commonjs-exports",
+      "node_modules/scheduler/cjs/scheduler.production.js",
+      "node_modules/scheduler/index.js",
+      "node_modules/react-dom/index.js?commonjs-module",
+      "node_modules/react-dom/cjs/react-dom.production.js?commonjs-exports",
+      "node_modules/react-dom/cjs/react-dom.production.js",
+      "node_modules/react-dom/index.js",
+      "node_modules/react-dom/cjs/react-dom-client.production.js",
+      "node_modules/react-dom/client.js",
+      "node_modules/react-dom/client.js?commonjs-es-import",
+      "optimized/src/shared/api/client.ts",
+      "optimized/src/app/state.ts",
+      "optimized/src/app/Store.tsx",
+      "\u0000vite/preload-helper.js",
+      "optimized/src/features/auth/Login.tsx",
+      "node_modules/lucide-react/dist/esm/shared/src/utils.js",
+      "node_modules/lucide-react/dist/esm/defaultAttributes.js",
+      "node_modules/lucide-react/dist/esm/Icon.js",
+      "node_modules/lucide-react/dist/esm/createLucideIcon.js",
+      "node_modules/lucide-react/dist/esm/icons/activity.js",
+      "node_modules/lucide-react/dist/esm/icons/chevron-down.js",
+      "node_modules/lucide-react/dist/esm/icons/flask-conical.js",
+      "node_modules/lucide-react/dist/esm/icons/layout-dashboard.js",
+      "node_modules/lucide-react/dist/esm/icons/network.js",
+      "node_modules/lucide-react/dist/esm/icons/refresh-cw.js",
+      "node_modules/lucide-react/dist/esm/icons/settings.js",
+      "node_modules/lucide-react/dist/esm/icons/shield-alert.js",
+      "optimized/src/app/App.tsx",
+      "optimized/src/performance.ts",
+      "optimized/src/styles.css",
+      "optimized/src/main.tsx",
+      "optimized/index.html"
+    ]
+  },
+  {
+    "file": "assets/Overview-Ck5u3oK1.js",
+    "entry": false,
+    "bytes": 5370,
+    "gzip": 2041,
+    "imports": [
+      "assets/index-uGsPdDVF.js",
+      "assets/Chart-BMJuYlI4.js"
+    ],
+    "dynamicImports": [],
+    "modules": [
+      "node_modules/lucide-react/dist/esm/icons/radar.js",
+      "optimized/src/domain/analytics.ts",
+      "optimized/src/features/overview/Overview.tsx"
+    ]
+  },
+  {
+    "file": "assets/Alerts-hpwckxSX.js",
+    "entry": false,
+    "bytes": 51768,
+    "gzip": 15465,
+    "imports": [
+      "assets/index-uGsPdDVF.js"
+    ],
+    "dynamicImports": [
+      "assets/Details-C75Bv6vl.js"
+    ],
+    "modules": [
+      "node_modules/react-dom/index.js?commonjs-es-import",
+      "node_modules/@tanstack/virtual-core/dist/esm/lazy-measurements.js",
+      "node_modules/@tanstack/virtual-core/dist/esm/utils.js",
+      "node_modules/@tanstack/virtual-core/dist/esm/scroll-classifier.js",
+      "node_modules/@tanstack/virtual-core/dist/esm/ios-gesture.js",
+      "node_modules/@tanstack/virtual-core/dist/esm/index.js",
+      "node_modules/@tanstack/react-virtual/dist/esm/index.js",
+      "shared/domain/logs.ts",
+      "optimized/src/features/alerts/LogRow.tsx",
+      "optimized/src/features/alerts/Alerts.tsx"
+    ]
+  },
+  {
+    "file": "assets/Experiments-tFnYJEHN.js",
+    "entry": false,
+    "bytes": 2648,
+    "gzip": 933,
+    "imports": [
+      "assets/index-uGsPdDVF.js"
+    ],
+    "dynamicImports": [],
+    "modules": [
+      "optimized/src/features/experiments/Experiments.tsx"
+    ]
+  },
+  {
+    "file": "assets/Settings-B1oVkY0U.js",
+    "entry": false,
+    "bytes": 3627,
+    "gzip": 1500,
+    "imports": [
+      "assets/index-uGsPdDVF.js",
+      "assets/permissions-DQ1y2XBU.js"
+    ],
+    "dynamicImports": [],
+    "modules": [
+      "optimized/src/features/settings/Users.tsx",
+      "optimized/src/features/settings/Settings.tsx"
+    ]
+  },
+  {
+    "file": "assets/Details-C75Bv6vl.js",
+    "entry": false,
+    "bytes": 3261,
+    "gzip": 1402,
+    "imports": [
+      "assets/index-uGsPdDVF.js",
+      "assets/permissions-DQ1y2XBU.js",
+      "assets/Chart-BMJuYlI4.js"
+    ],
+    "dynamicImports": [],
+    "modules": [
+      "optimized/src/domain/evidence.ts",
+      "optimized/src/features/alerts/Details.tsx"
+    ]
+  },
+  {
+    "file": "assets/Chart-BMJuYlI4.js",
+    "entry": false,
+    "bytes": 494,
+    "gzip": 392,
+    "imports": [
+      "assets/index-uGsPdDVF.js"
+    ],
+    "dynamicImports": [],
+    "modules": [
+      "optimized/src/shared/ui/Chart.tsx"
+    ]
+  },
+  {
+    "file": "assets/permissions-DQ1y2XBU.js",
+    "entry": false,
+    "bytes": 127,
+    "gzip": 127,
+    "imports": [],
+    "dynamicImports": [],
+    "modules": [
+      "optimized/src/domain/permissions.ts"
+    ]
+  }
+]
